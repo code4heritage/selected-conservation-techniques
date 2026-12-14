@@ -14,15 +14,15 @@
     "publisher": "文化庁",
     "url": "https://kunishitei.bunka.go.jp/",
     "terms_url": "https://kunishitei.bunka.go.jp/top/policy",
-    "accessed_date": "2026-12-07",
-    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年12月7日に利用）\n上記を加工して作成"
+    "accessed_date": "2026-12-14",
+    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年12月14日に利用）\n上記を加工して作成"
   },
   "generator": {
     "name": "heritage-crawler",
     "version": "0.1.0"
   },
   "counts": {
-    "records": 83,
+    "records": 84,
     "files": 1,
     "with_coordinates": 0
   },
@@ -47,46 +47,46 @@
     "holders.alias_kana": "保持者（関係技芸者）の芸名・雅号等 ふりがな",
     "holders.certificate_date": "認定書の交付又は再発行の年月日（選択書の交付年月日）",
     "holders.certification_class": "認定区分",
-    "holders.date": "認定（指定）年月日",
-    "holders.name": "保持者（関係技芸者）の氏名",
-    "holders.name_kana": "保持者（関係技芸者）の氏名 ふりがな",
+    "holders.date": "認定・指名年月日",
+    "holders.name": "保持団体（関係技芸者の団体）の名称",
+    "holders.name_kana": "保持団体（関係技芸者の団体）の名称 ふりがな",
     "holders.representative": "保持団体（関係技芸者の団体）の代表者氏名",
     "holders.representative_kana": "保持団体（関係技芸者の団体）の代表者氏名 ふりがな",
     "has_attachment": "添付ファイルの有無",
     "has_photo": "写真の有無"
   },
   "fields": {
-    "ledger_id": 83,
-    "managed_id": 83,
-    "category_code": 83,
-    "category_name": 83,
-    "url": 83,
-    "name": 83,
-    "name_kana": 82,
-    "types": 83,
+    "ledger_id": 84,
+    "managed_id": 84,
+    "category_code": 84,
+    "category_name": 84,
+    "url": 84,
+    "name": 84,
+    "name_kana": 83,
+    "types": 84,
     "notes": 17,
-    "designation_kind": 83,
-    "certification_class": 80,
-    "designated_date": 83,
-    "criteria": 12,
+    "designation_kind": 84,
+    "certification_class": 81,
+    "designated_date": 84,
+    "criteria": 13,
     "description": 77,
     "detailed_description": 5,
-    "holders": 81,
-    "has_attachment": 83,
-    "has_photo": 83
+    "holders": 82,
+    "has_attachment": 84,
+    "has_photo": 84
   },
   "facets": {
     "types": {
-      "有形": 47,
+      "有形": 48,
       "無形": 31,
       "有形・無形文化財等関係": 5
     },
     "criteria": {
       "二 有形文化財等の修理等の技術等の表現に欠くことのできない材料の生産、製造等又 は用具の製作、修理等の技術又は技能で保存の措置を講ずる必要のあるもの": 11,
-      "一 有形文化財、有形の民俗文化財又は記念物の保存のために欠くことのできない伝統 的な技術又は技能のうち修理、復旧、復元、模写、模造等に係るもの（次項において「有形文化財等の修理等の技術等」という。）で保存の措置を講ずる必要のあるもの": 1
+      "一 有形文化財、有形の民俗文化財又は記念物の保存のために欠くことのできない伝統 的な技術又は技能のうち修理、復旧、復元、模写、模造等に係るもの（次項において「有形文化財等の修理等の技術等」という。）で保存の措置を講ずる必要のあるもの": 2
     },
     "designation_kind": {
-      "認定": 83
+      "認定": 84
     }
   },
   "files": [
@@ -94,7 +94,7 @@
       "path": "data/99_unspecified.jsonl",
       "area_code": "99",
       "area_name": "地域を定めない",
-      "records": 83
+      "records": 84
     }
   ]
 }
