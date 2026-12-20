@@ -49,7 +49,7 @@
     "holders.certification_class": "認定区分",
     "holders.date": "認定・指名年月日",
     "holders.name": "保持団体（関係技芸者の団体）の名称",
-    "holders.name_kana": "保持団体（関係技芸者の団体）の名称 ふりがな",
+    "holders.name_kana": "保持者（関係技芸者）の氏名 ふりがな",
     "holders.representative": "保持団体（関係技芸者の団体）の代表者氏名",
     "holders.representative_kana": "保持団体（関係技芸者の団体）の代表者氏名 ふりがな",
     "has_attachment": "添付ファイルの有無",
